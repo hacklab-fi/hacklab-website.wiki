@@ -48,10 +48,11 @@ Kun jäsenyhdistys on toimittanut tiedot tehdään seuraavat toimenpiteet:
 | hacklabfi.membercount_date | timestamp                    | viimeisin ajanhetki kun membercount on päivitetty                                                                                              |
 | hacklabfi.membercount      | integer                      | membercount NOTE: halutaanko erikseen tieto keillä on tilankäyttöoikeus ja ketkä ovat vain jäseniä (harrastaako tätä kukaan muu kuin tampere?) |
 | hackabfi.last_check_date   | timestamp                    | viimeisin datetime kun tiedot on tarkistettu ja jäsenvelovoitteet hoidettu                                                                     |
+| hackabfi.contact              | email                        |              
 | osoite                     | adderss                      | päivitä tarpeen mukaan kaikki yhteystiedot                                                                                                     |
 | irc                        | irc channel / matrix channel |                                                                                                                                                |
 | twitter                    | url                          |                                                                                                                                                |
-| contact_email              | email                        |              
+
 
 ## Muistuttelu
 
